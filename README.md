@@ -2,8 +2,7 @@
 
 Crypto & DeFi tinkerer | Python + Automation + Multi-wallet orchestration
 
-I explore testnets, token flows, and automation across EVM/L2 chains.  
-Here you’ll find small but complete projects — each clean, reproducible, and practical.
+
 
 ---
 
